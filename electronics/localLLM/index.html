@@ -20,7 +20,7 @@
     
     
       
-        <title>Local LMM - Manual of CoMBI</title>
+        <title>Local LMM (2026) - Manual of CoMBI</title>
       
     
     
@@ -62,7 +62,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#local-lmm" class="md-skip">
+        <a href="#local-lmm-2026" class="md-skip">
           Skip to content
         </a>
       
@@ -97,7 +97,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Local LMM
+              Local LMM (2026)
             
           </span>
         </div>
@@ -1478,36 +1478,27 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#ollama" class="md-nav__link">
+  <a href="#lm-studio" class="md-nav__link">
     <span class="md-ellipsis">
-      Ollamaをインストール
+      LM studio
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#web-ui" class="md-nav__link">
+  <a href="#llm" class="md-nav__link">
     <span class="md-ellipsis">
-      Web UIをインストール
+      LLM
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#web-ui_1" class="md-nav__link">
+  <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
-      Web UIを使う
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#web-ui_2" class="md-nav__link">
-    <span class="md-ellipsis">
-      Web UIにログインできない？
+      アプリをつくる
     </span>
   </a>
   
@@ -1529,8 +1520,33 @@
 
 
 
-<h1 id="local-lmm">Local LMM</h1>
-<p>(2024.5)</p>
+<h1 id="local-lmm-2026">Local LMM　(2026)</h1>
+<p>Mac Studio M2 Ultra 128GB, MacBookPro M1 Max 64GB。メモリ帯域が効くらしい。</p>
+<h2 id="lm-studio">LM studio</h2>
+<ol>
+<li>会話するなら、LM studio</li>
+<li>エージェントなら、LM studio bionic</li>
+</ol>
+<h2 id="llm">LLM</h2>
+<ol>
+<li>LM studio bionic内から、Hugging Faceにアクセスできる。人気のモデルやMacに最適なMLXを選ぶ<ul>
+<li>Qwen4 35B(2026.12)</li>
+<li>Qwen3.8 27B(2026.6)</li>
+</ul>
+</li>
+</ol>
+<h2 id="_1">アプリをつくる</h2>
+<ol>
+<li>開発環境など必要なツールをインストール</li>
+<li>LM studioで、新規プロジェクト</li>
+<li>プロジェクト内で、新規チャット</li>
+<li>チャットを始める</li>
+<li>エージェントがアクセスしてよいフォルダを決め、許可を出す<ul>
+<li>Qwen3.8では、コンテキスト長が10万を超えると、動作が遅くなる。チャットを新たにつくって、続きを依頼する。</li>
+</ul>
+</li>
+</ol>
+<h1 id="local-lmm-20245">Local LMM　(2024.5)</h1>
 <p>Macは統合メモリなので、VRAMを利用するLLMを動かしやすいらしい。たっぷりのVRAMを搭載したdGPUは高いけど、MacならApple Siliconでよい。Mac Studio M2 Ultra Unified memory 128GB</p>
 <h2 id="ollama">Ollamaをインストール</h2>
 <ol>
